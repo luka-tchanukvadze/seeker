@@ -1,8 +1,8 @@
 [
  {
-  "id": "luka-desktop",
-  "name": "LUKA-DESKTOP",
-  "owner": "Luka",
+  "id": "kelsier-desktop",
+  "name": "KELSIER-DESKTOP",
+  "owner": "Kelsier",
   "os": "Windows 11 Pro 24H2",
   "profile": "gaming-ai",
   "ip": "192.168.1.20",
@@ -39,9 +39,9 @@
   "unavailable": []
  },
  {
-  "id": "nika-laptop",
-  "name": "NIKA-LAPTOP",
-  "owner": "Nika",
+  "id": "sazed-laptop",
+  "name": "SAZED-LAPTOP",
+  "owner": "Sazed",
   "os": "Windows 11 Home 24H2",
   "profile": "office-dev",
   "ip": "192.168.1.31",

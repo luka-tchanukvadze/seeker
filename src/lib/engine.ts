@@ -31,9 +31,10 @@ export function makeSample(
   t: number, base: Partial<Record<MetricKey, number | null>>, unavailable: MetricKey[],
   procs: { topCpu: ProcessInfo[]; topRam: ProcessInfo[] }, override: Override | null, rnd: () => number = Math.random,
 ): Sample {
+  // Noise scales with the value, so an idle 1.5% CPU does not jump to 0% or 8%.
   const v = (k: MetricKey, spread: number, lo = 0, hi = 100) => {
     const b = base[k];
-    return b === null || b === undefined ? null : r1(clamp(jitter(b, spread, rnd), lo, hi));
+    return b === null || b === undefined ? null : r1(clamp(jitter(b, Math.min(spread, Math.max(0.3, Math.abs(b) * 0.3)), rnd), lo, hi));
   };
   const values: Record<MetricKey, number | null> = {
     cpu: v("cpu", 6), ramAvail: v("ramAvail", 1.2), swap: v("swap", 0.8),
@@ -160,7 +161,8 @@ export const STATUS_LABEL: Record<CommandStatus, string> = {
 };
 export const FINAL: CommandStatus[] = ["done", "failed", "expired", "probably_done", "not_confirmed"];
 const ALLOWED: Record<CommandStatus, CommandStatus[]> = {
-  pending: ["sent", "expired", "not_confirmed"],
+  // Wake-on-LAN has no agent to deliver to: pending goes straight to done or not_confirmed.
+  pending: ["sent", "expired", "done", "not_confirmed"],
   sent: ["accepted", "done", "failed", "expired"],
   accepted: ["done", "probably_done", "not_confirmed"],
   done: [], failed: [], expired: [], probably_done: [], not_confirmed: [],

@@ -1,14 +1,14 @@
 [
  {
   "id": "c-0001",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "type": "shutdown",
   "params": null,
   "status": "expired",
   "created": "2026-11-22T19:40:00.000Z",
   "expires": "2026-11-22T19:42:00.000Z",
   "finished": "2026-11-22T19:42:00.000Z",
-  "user": "luka",
+  "user": "vin",
   "history": [
    {
     "status": "pending",
@@ -25,14 +25,14 @@
  },
  {
   "id": "c-0002",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "type": "restart",
   "params": null,
   "status": "not_confirmed",
   "created": "2026-11-23T10:02:00.000Z",
   "expires": "2026-11-23T10:04:00.000Z",
   "finished": "2026-11-23T10:12:06.000Z",
-  "user": "luka",
+  "user": "vin",
   "history": [
    {
     "status": "pending",
@@ -70,7 +70,7 @@
   "created": "2026-11-24T05:20:00.000Z",
   "expires": "2026-11-24T05:22:00.000Z",
   "finished": "2026-11-24T05:20:05.000Z",
-  "user": "luka",
+  "user": "vin",
   "history": [
    {
     "status": "pending",
@@ -99,7 +99,7 @@
   "created": "2026-11-25T09:10:00.000Z",
   "expires": "2026-11-25T09:12:00.000Z",
   "finished": "2026-11-25T09:12:28.000Z",
-  "user": "luka",
+  "user": "vin",
   "history": [
    {
     "status": "pending",
@@ -133,7 +133,7 @@
   "created": "2026-11-26T19:26:00.000Z",
   "expires": "2026-11-26T19:28:00.000Z",
   "finished": "2026-11-26T19:31:04.000Z",
-  "user": "luka",
+  "user": "vin",
   "history": [
    {
     "status": "pending",
@@ -167,7 +167,7 @@
   "created": "2026-11-27T15:05:00.000Z",
   "expires": "2026-11-27T15:07:00.000Z",
   "finished": "2026-11-27T15:10:00.000Z",
-  "user": "luka",
+  "user": "vin",
   "history": [
    {
     "status": "pending",
@@ -184,7 +184,7 @@
  },
  {
   "id": "c-0007",
-  "computerId": "nika-laptop",
+  "computerId": "sazed-laptop",
   "type": "kill_process",
   "params": {
    "pid": 6630,
@@ -195,7 +195,7 @@
   "created": "2026-11-27T14:02:00.000Z",
   "expires": "2026-11-27T14:04:00.000Z",
   "finished": "2026-11-27T14:02:05.000Z",
-  "user": "luka",
+  "user": "vin",
   "history": [
    {
     "status": "pending",

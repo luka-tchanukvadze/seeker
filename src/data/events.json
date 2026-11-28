@@ -141,7 +141,7 @@
  },
  {
   "id": "ev-001",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "rule": "RAM",
   "start": "2026-11-22T16:31:00.000Z",
   "end": "2026-11-22T19:58:00.000Z",
@@ -215,7 +215,7 @@
  },
  {
   "id": "ev-006",
-  "computerId": "nika-laptop",
+  "computerId": "sazed-laptop",
   "rule": "RAM",
   "start": "2026-11-23T11:22:00.000Z",
   "end": "2026-11-23T12:31:00.000Z",
@@ -277,7 +277,7 @@
  },
  {
   "id": "ev-002",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "rule": "RAM",
   "start": "2026-11-24T15:38:00.000Z",
   "end": "2026-11-24T17:57:00.000Z",
@@ -379,7 +379,7 @@
  },
  {
   "id": "ev-003",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "rule": "RAM",
   "start": "2026-11-26T16:14:00.000Z",
   "end": "2026-11-26T19:06:00.000Z",
@@ -425,7 +425,7 @@
  },
  {
   "id": "ev-005",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "rule": "GPU",
   "start": "2026-11-26T18:10:00.000Z",
   "end": "2026-11-26T18:48:00.000Z",
@@ -481,7 +481,7 @@
  },
  {
   "id": "ev-007",
-  "computerId": "nika-laptop",
+  "computerId": "sazed-laptop",
   "rule": "RAM",
   "start": "2026-11-27T12:40:00.000Z",
   "end": "2026-11-27T13:55:00.000Z",
@@ -515,7 +515,7 @@
  },
  {
   "id": "ev-004",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "rule": "RAM",
   "start": "2026-11-27T15:52:00.000Z",
   "end": "2026-11-27T18:41:00.000Z",

@@ -75,6 +75,8 @@ export interface PerfEvent {
   peak: { metric: MetricKey; value: number; unit: string };
   cause: string;
   processes: Pick<ProcessInfo, "pid" | "name" | "cpu" | "rssMb">[];
+  /** Rule results of the 12-sample window when the event started (live events only). */
+  window?: (boolean | null)[];
 }
 
 /** Rows of the RAM recommendation table (thesis Table "RAM-ის რეკომენდაციის შერჩევა"). */
@@ -168,5 +170,5 @@ export interface DemoData {
   commands: Command[];
   scenarios: Scenario[];
   settings: Settings;
-  user: { username: string; displayName: string; role: "admin" };
+  user: { username: string; displayName: string; email: string; role: "admin" };
 }

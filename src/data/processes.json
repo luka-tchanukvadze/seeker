@@ -1,5 +1,5 @@
 {
- "luka-desktop": {
+ "kelsier-desktop": {
   "topCpu": [
    {
     "pid": 14220,
@@ -75,7 +75,7 @@
    }
   ]
  },
- "nika-laptop": {
+ "sazed-laptop": {
   "topCpu": [
    {
     "pid": 8812,

@@ -1,6 +1,7 @@
-// Loads the dummy JSON data and shifts every timestamp so that the dataset's "now" (meta.generatedAt)
-// becomes the real current time. This keeps the demo fresh: events are always "2 days ago", etc.
-// Call loadDemoData() on the client only (it depends on Date.now()).
+// Loads the dummy JSON data and shifts every timestamp by whole weeks, so the dataset's "now"
+// (meta.generatedAt, a Saturday 20:00 in Tbilisi) lands in the current week. Shifting by whole weeks
+// keeps weekdays and times of day intact ("every weekday at 09:00", "in the evening"); the app's
+// simulated clock then starts at that moment. Call loadDemoData() on the client only.
 import type {
   Command, Computer, DemoData, MetricKey, MetricPoint, PerfEvent, ProcessInfo, Recommendation,
   Scenario, ServerInfo, Settings,
@@ -27,7 +28,10 @@ interface HistoryFile {
 const METRICS: MetricKey[] = ["cpu", "ramAvail", "swap", "diskRead", "diskWrite", "netIn", "netOut", "cpuTemp", "gpuUtil", "gpuTemp", "gpuClock", "gpuMem"];
 
 export function loadDemoData(now: number = Date.now()): DemoData {
-  const offset = now - Date.parse(meta.generatedAt);
+  const WEEK = 7 * 864e5;
+  const base = Date.parse(meta.generatedAt);
+  const offset = Math.max(0, Math.floor((now - base) / WEEK)) * WEEK;
+  const start = base + offset; // simulated "now": the most recent dataset weekday/time
   const shift = (s: string) => new Date(Date.parse(s) + offset).toISOString();
   const shiftOpt = (s: string | null) => (s === null ? null : shift(s));
 
@@ -52,7 +56,7 @@ export function loadDemoData(now: number = Date.now()): DemoData {
 
   const server = serverJson as ServerInfo;
   return {
-    generatedAt: new Date(now).toISOString(),
+    generatedAt: new Date(start).toISOString(),
     computers,
     server: { ...server, uptimeSince: shift(server.uptimeSince), tls: { ...server.tls, validUntil: shift(server.tls.validUntil) } },
     history,

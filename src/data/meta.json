@@ -1,8 +1,9 @@
 {
  "generatedAt": "2026-11-28T16:00:00.000Z",
  "user": {
-  "username": "luka",
-  "displayName": "Luka",
+  "username": "vin",
+  "displayName": "Vin",
+  "email": "vin@seeker.local",
   "role": "admin"
  }
 }

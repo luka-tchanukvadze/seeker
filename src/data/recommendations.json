@@ -1,7 +1,7 @@
 [
  {
   "id": "rec-001",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "date": "2026-11-27T19:00:00.000Z",
   "rule": "RAM",
   "severity": "warning",
@@ -50,7 +50,7 @@
  },
  {
   "id": "rec-002",
-  "computerId": "nika-laptop",
+  "computerId": "sazed-laptop",
   "date": "2026-11-27T14:00:00.000Z",
   "rule": "RAM",
   "severity": "warning",
@@ -96,7 +96,7 @@
  },
  {
   "id": "rec-003",
-  "computerId": "luka-desktop",
+  "computerId": "kelsier-desktop",
   "date": "2026-11-26T19:00:00.000Z",
   "rule": "GPU",
   "severity": "info",

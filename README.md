@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Seeker
 
-## Getting Started
+Demo web panel for the BIT-21 practical project **"A Raspberry Pi-Based System for Computer Monitoring and Management"** (Business and Technology University, 2026).
 
-First, run the development server:
+Seeker shows the state of home computers, explains the probable cause of slowdowns, gives recommendations based on the computer's own data, and lets you wake, restart and shut down computers or end processes. This demo runs entirely in the browser with **simulated data**: no backend, nothing leaves the browser.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## What works
+
+- **Overview:** computers, Raspberry Pi server status, latest events, new recommendations.
+- **Computers:** live 5-second metrics, 24 h / 7 d / 30 d history, top processes by CPU and by memory, the live rolling-window analyzer.
+- **Events:** 30-day timeline, filters, event details (window, processes, related recommendations).
+- **Recommendations:** evidence and a row-by-row "why" for the RAM decision table.
+- **Control:** wake (Wake-on-LAN), restart, shut down, end process; command lifecycle with expiry, duplicate protection and PID + creation-time checks.
+- **Lab:** the 9 thesis test scenarios run through the real engine (expected vs actual, evidence, engine log), plus live injection of situations into the simulation.
+- **Raspberry Pi, Settings, Setup guide, login/logout, Ctrl+K command palette, agent log terminal (`` ` ``), simulation speed 1x/10x/60x.**
+
+The analysis rules, rolling window, recommendation table and command state machine are in `src/lib/engine.ts` and follow chapter 4 of the thesis.
+
+## Run locally
+
+```powershell
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Other scripts:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Command | What it does |
+|---|---|
+| `npm run data` | Regenerates the dummy data in `src/data/*.json` (fixed seed, same output every time) |
+| `npm run smoke` | Runs the interactive flows against the real store (16 checks) |
+| `npm run typecheck` / `npm run lint` | TypeScript and ESLint |
+| `npm run build` | Production build |
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push this folder to a GitHub repository.
+2. In Vercel: **Add New → Project**, import the repository. The framework is detected as Next.js; no environment variables are needed.
+3. Deploy. The demo link goes into the thesis (Appendix 4).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project structure
+
+```
+src/app/          pages (App Router)
+src/components/   shell (sidebar, top bar, terminal, palette), UI kit, domain components
+src/lib/          engine.ts (rules, window, commands), lab.ts (test harness), data.ts, types.ts
+src/store/        seeker.ts: state and the live simulation
+src/data/         dummy JSON data
+scripts/          generate-data.mjs, smoke.ts
+```
+
+## Notes
+
+- Timestamps are shifted by whole weeks so the data's "now" (a Saturday 20:00) falls in the current week; the top bar shows this simulated clock.
+- The name comes from the Seekers in Brandon Sanderson's *Mistborn*, who sense others using their powers; Seeker senses what happens on your computers.
