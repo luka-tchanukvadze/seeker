@@ -1,0 +1,146 @@
+[
+ {
+  "id": "rec-001",
+  "computerId": "luka-desktop",
+  "date": "2026-11-27T19:00:00.000Z",
+  "rule": "RAM",
+  "severity": "warning",
+  "title": "Consider adding more RAM",
+  "body": "On 4 of the last 7 days available memory stayed under 10% for over an hour in the evening, with the same work programs open and swap space 45-60% occupied. No single process kept growing.",
+  "action": "Consider upgrading from 16 GB to 32 GB. Before buying, check whether you need ollama.exe and Chrome open at the same time.",
+  "eventIds": [
+   "ev-001",
+   "ev-002",
+   "ev-003",
+   "ev-004"
+  ],
+  "evidence": [
+   "4 RAM events in 7 days (minimum 3)",
+   "Swap occupied 45-60% during events",
+   "Same programs each time: ollama.exe, chrome.exe, code.exe",
+   "Largest process stable at about 5.2 GB"
+  ],
+  "trace": [
+   {
+    "row": 1,
+    "condition": "One process uses a large share of memory and keeps growing",
+    "result": false,
+    "detail": "ollama.exe stays at about 5.2 GB; no steady growth."
+   },
+   {
+    "row": 2,
+    "condition": "Shortage appears only when many programs are open at once",
+    "result": false,
+    "detail": "The same 3-5 usual programs were open each time."
+   },
+   {
+    "row": 3,
+    "condition": "Shortage on usual programs on at least 3 of the last 7 days, and swap is occupied",
+    "result": true,
+    "detail": "4 of 7 days; swap 45-60% occupied."
+   },
+   {
+    "row": 4,
+    "condition": "Other cases (for example, only during occasional demanding work)",
+    "result": false,
+    "detail": "Not reached: an earlier row matched."
+   }
+  ],
+  "state": "new"
+ },
+ {
+  "id": "rec-002",
+  "computerId": "nika-laptop",
+  "date": "2026-11-27T14:00:00.000Z",
+  "rule": "RAM",
+  "severity": "warning",
+  "title": "Restart ms-teams.exe: it keeps growing",
+  "body": "ms-teams.exe grew from about 0.6 GB to 4.1 GB within one working day, and available memory fell under 10%. The same pattern happened 5 days ago and is starting again today.",
+  "action": "Restart Microsoft Teams once a day or update it. Adding RAM is not recommended: the problem is one growing process.",
+  "eventIds": [
+   "ev-006",
+   "ev-007"
+  ],
+  "evidence": [
+   "ms-teams.exe: 0.6 GB → 4.1 GB in 8 h",
+   "2 RAM events, both with the same growing process",
+   "Other programs stable"
+  ],
+  "trace": [
+   {
+    "row": 1,
+    "condition": "One process uses a large share of memory and keeps growing",
+    "result": true,
+    "detail": "ms-teams.exe grew about 7× during the day."
+   },
+   {
+    "row": 2,
+    "condition": "Shortage appears only when many programs are open at once",
+    "result": false,
+    "detail": "Not reached: row 1 matched."
+   },
+   {
+    "row": 3,
+    "condition": "Shortage on usual programs on at least 3 of the last 7 days, and swap is occupied",
+    "result": false,
+    "detail": "Not reached: row 1 matched."
+   },
+   {
+    "row": 4,
+    "condition": "Other cases",
+    "result": false,
+    "detail": "Not reached: row 1 matched."
+   }
+  ],
+  "state": "new"
+ },
+ {
+  "id": "rec-003",
+  "computerId": "luka-desktop",
+  "date": "2026-11-26T19:00:00.000Z",
+  "rule": "GPU",
+  "severity": "info",
+  "title": "Check the GPU cooling",
+  "body": "During a game the GPU reached 88 °C and lowered its clock from about 2610 MHz to 1830 MHz for 38 minutes. This points to possible overheating.",
+  "action": "Clean dust from the GPU and case fans and check the airflow. If it repeats, review the fan curve.",
+  "eventIds": [
+   "ev-005"
+  ],
+  "evidence": [
+   "Peak 88 °C at 94-99% load",
+   "Clock dropped by about 30%",
+   "1 event in 30 days"
+  ],
+  "trace": [],
+  "state": "seen"
+ },
+ {
+  "id": "rec-004",
+  "computerId": "office-pc",
+  "date": "2026-11-28T06:00:00.000Z",
+  "rule": "DISK",
+  "severity": "info",
+  "title": "Move the antivirus scan out of work hours",
+  "body": "Every weekday at about 09:00 the hard disk read latency rises to 38-58 ms (warning level is 25 ms) while MsMpEng.exe scans files.",
+  "action": "Schedule the Microsoft Defender scan for the lunch break or after work. If the disk stays slow at other times, consider replacing the HDD with an SSD.",
+  "eventIds": [
+   "ev-008",
+   "ev-009",
+   "ev-010",
+   "ev-011",
+   "ev-012",
+   "ev-013",
+   "ev-014",
+   "ev-015",
+   "ev-016",
+   "ev-017"
+  ],
+  "evidence": [
+   "10 disk events in 14 days, all around 09:00",
+   "MsMpEng.exe active in every event",
+   "Disk type: HDD"
+  ],
+  "trace": [],
+  "state": "new"
+ }
+]

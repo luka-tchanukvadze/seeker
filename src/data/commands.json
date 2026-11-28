@@ -1,0 +1,218 @@
+[
+ {
+  "id": "c-0001",
+  "computerId": "luka-desktop",
+  "type": "shutdown",
+  "params": null,
+  "status": "expired",
+  "created": "2026-11-22T19:40:00.000Z",
+  "expires": "2026-11-22T19:42:00.000Z",
+  "finished": "2026-11-22T19:42:00.000Z",
+  "user": "luka",
+  "history": [
+   {
+    "status": "pending",
+    "at": "2026-11-22T19:40:00.000Z",
+    "note": "Created after confirmation"
+   },
+   {
+    "status": "expired",
+    "at": "2026-11-22T19:42:00.000Z",
+    "note": "Agent did not ask for commands within 2 minutes"
+   }
+  ],
+  "result": "Not executed: the command expired."
+ },
+ {
+  "id": "c-0002",
+  "computerId": "luka-desktop",
+  "type": "restart",
+  "params": null,
+  "status": "not_confirmed",
+  "created": "2026-11-23T10:02:00.000Z",
+  "expires": "2026-11-23T10:04:00.000Z",
+  "finished": "2026-11-23T10:12:06.000Z",
+  "user": "luka",
+  "history": [
+   {
+    "status": "pending",
+    "at": "2026-11-23T10:02:00.000Z",
+    "note": "Created"
+   },
+   {
+    "status": "sent",
+    "at": "2026-11-23T10:02:04.000Z",
+    "note": "Delivered in the agent's response"
+   },
+   {
+    "status": "accepted",
+    "at": "2026-11-23T10:02:06.000Z",
+    "note": "Agent accepted, restarting"
+   },
+   {
+    "status": "not_confirmed",
+    "at": "2026-11-23T10:12:06.000Z",
+    "note": "No new boot_time within 10 minutes"
+   }
+  ],
+  "result": "Restart could not be confirmed."
+ },
+ {
+  "id": "c-0003",
+  "computerId": "office-pc",
+  "type": "kill_process",
+  "params": {
+   "pid": 3120,
+   "name": "MsMpEng.exe",
+   "created": "2026-11-24T04:39:00.000Z"
+  },
+  "status": "failed",
+  "created": "2026-11-24T05:20:00.000Z",
+  "expires": "2026-11-24T05:22:00.000Z",
+  "finished": "2026-11-24T05:20:05.000Z",
+  "user": "luka",
+  "history": [
+   {
+    "status": "pending",
+    "at": "2026-11-24T05:20:00.000Z",
+    "note": "Created after confirmation"
+   },
+   {
+    "status": "sent",
+    "at": "2026-11-24T05:20:03.000Z",
+    "note": "Delivered"
+   },
+   {
+    "status": "failed",
+    "at": "2026-11-24T05:20:05.000Z",
+    "note": "Access denied: protected process"
+   }
+  ],
+  "result": "Failed: Windows protects this process."
+ },
+ {
+  "id": "c-0004",
+  "computerId": "office-pc",
+  "type": "restart",
+  "params": null,
+  "status": "done",
+  "created": "2026-11-25T09:10:00.000Z",
+  "expires": "2026-11-25T09:12:00.000Z",
+  "finished": "2026-11-25T09:12:28.000Z",
+  "user": "luka",
+  "history": [
+   {
+    "status": "pending",
+    "at": "2026-11-25T09:10:00.000Z",
+    "note": "Created"
+   },
+   {
+    "status": "sent",
+    "at": "2026-11-25T09:10:02.000Z",
+    "note": "Delivered"
+   },
+   {
+    "status": "accepted",
+    "at": "2026-11-25T09:10:03.000Z",
+    "note": "Agent accepted, restarting"
+   },
+   {
+    "status": "done",
+    "at": "2026-11-25T09:12:28.000Z",
+    "note": "Agent reconnected with a new boot_time"
+   }
+  ],
+  "result": "Restarted; back online after 2 min 25 s."
+ },
+ {
+  "id": "c-0005",
+  "computerId": "media-server",
+  "type": "shutdown",
+  "params": null,
+  "status": "probably_done",
+  "created": "2026-11-26T19:26:00.000Z",
+  "expires": "2026-11-26T19:28:00.000Z",
+  "finished": "2026-11-26T19:31:04.000Z",
+  "user": "luka",
+  "history": [
+   {
+    "status": "pending",
+    "at": "2026-11-26T19:26:00.000Z",
+    "note": "Created after confirmation"
+   },
+   {
+    "status": "sent",
+    "at": "2026-11-26T19:26:03.000Z",
+    "note": "Delivered"
+   },
+   {
+    "status": "accepted",
+    "at": "2026-11-26T19:26:04.000Z",
+    "note": "Agent accepted, shutting down"
+   },
+   {
+    "status": "probably_done",
+    "at": "2026-11-26T19:31:04.000Z",
+    "note": "Agent stopped sending data within 5 minutes"
+   }
+  ],
+  "result": "Probably shut down (cannot be confirmed directly)."
+ },
+ {
+  "id": "c-0006",
+  "computerId": "media-server",
+  "type": "wake",
+  "params": null,
+  "status": "not_confirmed",
+  "created": "2026-11-27T15:05:00.000Z",
+  "expires": "2026-11-27T15:07:00.000Z",
+  "finished": "2026-11-27T15:10:00.000Z",
+  "user": "luka",
+  "history": [
+   {
+    "status": "pending",
+    "at": "2026-11-27T15:05:00.000Z",
+    "note": "Magic packet sent to A8:A1:59:3E:2B:90"
+   },
+   {
+    "status": "not_confirmed",
+    "at": "2026-11-27T15:10:00.000Z",
+    "note": "Agent did not reconnect within 5 minutes"
+   }
+  ],
+  "result": "Start-up could not be confirmed. Is the Ethernet cable connected?"
+ },
+ {
+  "id": "c-0007",
+  "computerId": "nika-laptop",
+  "type": "kill_process",
+  "params": {
+   "pid": 6630,
+   "name": "ms-teams.exe",
+   "created": "2026-11-27T05:06:00.000Z"
+  },
+  "status": "done",
+  "created": "2026-11-27T14:02:00.000Z",
+  "expires": "2026-11-27T14:04:00.000Z",
+  "finished": "2026-11-27T14:02:05.000Z",
+  "user": "luka",
+  "history": [
+   {
+    "status": "pending",
+    "at": "2026-11-27T14:02:00.000Z",
+    "note": "Created after confirmation"
+   },
+   {
+    "status": "sent",
+    "at": "2026-11-27T14:02:04.000Z",
+    "note": "Delivered"
+   },
+   {
+    "status": "done",
+    "at": "2026-11-27T14:02:05.000Z",
+    "note": "PID, name and creation time matched; process ended"
+   }
+  ],
+  "result": "Process 6630 (ms-teams.exe) ended."
+ }
+]

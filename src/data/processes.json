@@ -1,0 +1,234 @@
+{
+ "luka-desktop": {
+  "topCpu": [
+   {
+    "pid": 14220,
+    "name": "chrome.exe",
+    "created": "2026-11-28T06:15:00.000Z",
+    "cpu": 17.8,
+    "rssMb": 3920
+   },
+   {
+    "pid": 9912,
+    "name": "code.exe",
+    "created": "2026-11-28T07:02:00.000Z",
+    "cpu": 9.4,
+    "rssMb": 2140
+   },
+   {
+    "pid": 20114,
+    "name": "ollama.exe",
+    "created": "2026-11-28T14:40:00.000Z",
+    "cpu": 6.1,
+    "rssMb": 5230
+   },
+   {
+    "pid": 1268,
+    "name": "dwm.exe",
+    "created": "2026-11-28T06:12:00.000Z",
+    "cpu": 2.9,
+    "rssMb": 180
+   },
+   {
+    "pid": 17788,
+    "name": "Discord.exe",
+    "created": "2026-11-28T06:20:00.000Z",
+    "cpu": 1.7,
+    "rssMb": 610
+   }
+  ],
+  "topRam": [
+   {
+    "pid": 20114,
+    "name": "ollama.exe",
+    "created": "2026-11-28T14:40:00.000Z",
+    "cpu": 6.1,
+    "rssMb": 5230
+   },
+   {
+    "pid": 14220,
+    "name": "chrome.exe",
+    "created": "2026-11-28T06:15:00.000Z",
+    "cpu": 17.8,
+    "rssMb": 3920
+   },
+   {
+    "pid": 9912,
+    "name": "code.exe",
+    "created": "2026-11-28T07:02:00.000Z",
+    "cpu": 9.4,
+    "rssMb": 2140
+   },
+   {
+    "pid": 17788,
+    "name": "Discord.exe",
+    "created": "2026-11-28T06:20:00.000Z",
+    "cpu": 1.7,
+    "rssMb": 610
+   },
+   {
+    "pid": 6604,
+    "name": "Spotify.exe",
+    "created": "2026-11-28T06:25:00.000Z",
+    "cpu": 0.6,
+    "rssMb": 420
+   }
+  ]
+ },
+ "nika-laptop": {
+  "topCpu": [
+   {
+    "pid": 8812,
+    "name": "ms-teams.exe",
+    "created": "2026-11-28T05:05:00.000Z",
+    "cpu": 11.2,
+    "rssMb": 2960
+   },
+   {
+    "pid": 4410,
+    "name": "chrome.exe",
+    "created": "2026-11-28T05:10:00.000Z",
+    "cpu": 8.7,
+    "rssMb": 1810
+   },
+   {
+    "pid": 7730,
+    "name": "idea64.exe",
+    "created": "2026-11-28T05:40:00.000Z",
+    "cpu": 6.3,
+    "rssMb": 1450
+   },
+   {
+    "pid": 2290,
+    "name": "MsMpEng.exe",
+    "created": "2026-11-28T05:03:00.000Z",
+    "cpu": 1.9,
+    "rssMb": 310
+   },
+   {
+    "pid": 3016,
+    "name": "explorer.exe",
+    "created": "2026-11-28T05:03:00.000Z",
+    "cpu": 0.8,
+    "rssMb": 140
+   }
+  ],
+  "topRam": [
+   {
+    "pid": 8812,
+    "name": "ms-teams.exe",
+    "created": "2026-11-28T05:05:00.000Z",
+    "cpu": 11.2,
+    "rssMb": 2960
+   },
+   {
+    "pid": 4410,
+    "name": "chrome.exe",
+    "created": "2026-11-28T05:10:00.000Z",
+    "cpu": 8.7,
+    "rssMb": 1810
+   },
+   {
+    "pid": 7730,
+    "name": "idea64.exe",
+    "created": "2026-11-28T05:40:00.000Z",
+    "cpu": 6.3,
+    "rssMb": 1450
+   },
+   {
+    "pid": 2290,
+    "name": "MsMpEng.exe",
+    "created": "2026-11-28T05:03:00.000Z",
+    "cpu": 1.9,
+    "rssMb": 310
+   },
+   {
+    "pid": 5102,
+    "name": "OUTLOOK.EXE",
+    "created": "2026-11-28T05:12:00.000Z",
+    "cpu": 0.4,
+    "rssMb": 290
+   }
+  ]
+ },
+ "office-pc": {
+  "topCpu": [
+   {
+    "pid": 3120,
+    "name": "MsMpEng.exe",
+    "created": "2026-11-27T04:41:00.000Z",
+    "cpu": 1.4,
+    "rssMb": 360
+   },
+   {
+    "pid": 4480,
+    "name": "OUTLOOK.EXE",
+    "created": "2026-11-27T04:50:00.000Z",
+    "cpu": 0.6,
+    "rssMb": 410
+   },
+   {
+    "pid": 2896,
+    "name": "explorer.exe",
+    "created": "2026-11-27T04:41:00.000Z",
+    "cpu": 0.3,
+    "rssMb": 120
+   },
+   {
+    "pid": 6012,
+    "name": "EXCEL.EXE",
+    "created": "2026-11-27T07:05:00.000Z",
+    "cpu": 0.2,
+    "rssMb": 260
+   },
+   {
+    "pid": 1180,
+    "name": "svchost.exe",
+    "created": "2026-11-27T04:41:00.000Z",
+    "cpu": 0.2,
+    "rssMb": 95
+   }
+  ],
+  "topRam": [
+   {
+    "pid": 4480,
+    "name": "OUTLOOK.EXE",
+    "created": "2026-11-27T04:50:00.000Z",
+    "cpu": 0.6,
+    "rssMb": 410
+   },
+   {
+    "pid": 3120,
+    "name": "MsMpEng.exe",
+    "created": "2026-11-27T04:41:00.000Z",
+    "cpu": 1.4,
+    "rssMb": 360
+   },
+   {
+    "pid": 6012,
+    "name": "EXCEL.EXE",
+    "created": "2026-11-27T07:05:00.000Z",
+    "cpu": 0.2,
+    "rssMb": 260
+   },
+   {
+    "pid": 2896,
+    "name": "explorer.exe",
+    "created": "2026-11-27T04:41:00.000Z",
+    "cpu": 0.3,
+    "rssMb": 120
+   },
+   {
+    "pid": 1180,
+    "name": "svchost.exe",
+    "created": "2026-11-27T04:41:00.000Z",
+    "cpu": 0.2,
+    "rssMb": 95
+   }
+  ]
+ },
+ "media-server": {
+  "topCpu": [],
+  "topRam": []
+ }
+}

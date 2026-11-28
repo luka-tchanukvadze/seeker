@@ -1,0 +1,28 @@
+{
+ "thresholds": {
+  "cpuIdleMin": 10,
+  "ramAvailMin": 10,
+  "diskLatencyMax": 25,
+  "gpuTempMax": 85,
+  "gpuClockDropPct": 15
+ },
+ "window": {
+  "samples": 12,
+  "minMatches": 10,
+  "maxMissing": 2,
+  "sampleSeconds": 5,
+  "gapEndsEventSeconds": 60
+ },
+ "commands": {
+  "expirySeconds": 120,
+  "restartConfirmSeconds": 600,
+  "shutdownWaitSeconds": 300,
+  "wakeWaitSeconds": 300
+ },
+ "recommendation": {
+  "lookbackDays": 7,
+  "minDays": 3
+ },
+ "processBufferSeconds": 120,
+ "rawRetentionDays": 7
+}

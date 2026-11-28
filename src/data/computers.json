@@ -1,0 +1,160 @@
+[
+ {
+  "id": "luka-desktop",
+  "name": "LUKA-DESKTOP",
+  "owner": "Luka",
+  "os": "Windows 11 Pro 24H2",
+  "profile": "gaming-ai",
+  "ip": "192.168.1.20",
+  "mac": "9C:6B:00:2A:41:7E",
+  "cpu": {
+   "model": "AMD Ryzen 7 7700X",
+   "cores": 8,
+   "threads": 16
+  },
+  "ramGb": 16,
+  "disk": {
+   "model": "Samsung 980 PRO 1TB",
+   "type": "NVMe SSD",
+   "sizeGb": 1000
+  },
+  "gpu": {
+   "model": "NVIDIA GeForce RTX 4070",
+   "vramGb": 12
+  },
+  "wol": {
+   "supported": true,
+   "states": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "note": "BIOS allows wake from full shutdown (S5)."
+  },
+  "status": "online",
+  "lastSeen": "2026-11-28T15:59:57.000Z",
+  "bootTime": "2026-11-28T06:12:00.000Z",
+  "agentVersion": "0.9.0",
+  "tokenHint": "…7f3a",
+  "unavailable": []
+ },
+ {
+  "id": "nika-laptop",
+  "name": "NIKA-LAPTOP",
+  "owner": "Nika",
+  "os": "Windows 11 Home 24H2",
+  "profile": "office-dev",
+  "ip": "192.168.1.31",
+  "mac": "3C:22:FB:9A:10:C4",
+  "cpu": {
+   "model": "Intel Core i7-1255U",
+   "cores": 10,
+   "threads": 12
+  },
+  "ramGb": 16,
+  "disk": {
+   "model": "WD SN740 512GB",
+   "type": "NVMe SSD",
+   "sizeGb": 512
+  },
+  "gpu": null,
+  "wol": {
+   "supported": false,
+   "states": [],
+   "note": "Wi-Fi only: Wake-on-LAN is not available on this laptop."
+  },
+  "status": "online",
+  "lastSeen": "2026-11-28T15:59:56.000Z",
+  "bootTime": "2026-11-28T05:03:00.000Z",
+  "agentVersion": "0.9.0",
+  "tokenHint": "…c21d",
+  "unavailable": [
+   "gpuUtil",
+   "gpuTemp",
+   "gpuClock",
+   "gpuMem"
+  ]
+ },
+ {
+  "id": "office-pc",
+  "name": "OFFICE-PC",
+  "owner": "Office",
+  "os": "Windows 10 Pro 22H2",
+  "profile": "office",
+  "ip": "192.168.1.42",
+  "mac": "D8:BB:C1:05:77:21",
+  "cpu": {
+   "model": "Intel Core i5-8400",
+   "cores": 6,
+   "threads": 6
+  },
+  "ramGb": 8,
+  "disk": {
+   "model": "Seagate Barracuda 1TB",
+   "type": "HDD",
+   "sizeGb": 1000
+  },
+  "gpu": null,
+  "wol": {
+   "supported": true,
+   "states": [
+    "S3",
+    "S4"
+   ],
+   "note": "Wakes from sleep and hibernation only; fast startup blocks wake from shutdown."
+  },
+  "status": "online",
+  "lastSeen": "2026-11-28T15:59:58.000Z",
+  "bootTime": "2026-11-27T04:41:00.000Z",
+  "agentVersion": "0.9.0",
+  "tokenHint": "…0be9",
+  "unavailable": [
+   "cpuTemp",
+   "gpuUtil",
+   "gpuTemp",
+   "gpuClock",
+   "gpuMem"
+  ]
+ },
+ {
+  "id": "media-server",
+  "name": "MEDIA-SERVER",
+  "owner": "Home",
+  "os": "Ubuntu 24.04 LTS",
+  "profile": "office",
+  "ip": "192.168.1.50",
+  "mac": "A8:A1:59:3E:2B:90",
+  "cpu": {
+   "model": "Intel N100",
+   "cores": 4,
+   "threads": 4
+  },
+  "ramGb": 16,
+  "disk": {
+   "model": "Crucial P3 2TB",
+   "type": "NVMe SSD",
+   "sizeGb": 2000
+  },
+  "gpu": null,
+  "wol": {
+   "supported": true,
+   "states": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "note": "Wired Ethernet; wake from shutdown enabled in BIOS."
+  },
+  "status": "offline",
+  "lastSeen": "2026-11-26T19:31:00.000Z",
+  "bootTime": "2026-11-19T03:55:00.000Z",
+  "agentVersion": "0.9.0",
+  "tokenHint": "…94e2",
+  "unavailable": [
+   "gpuUtil",
+   "gpuTemp",
+   "gpuClock",
+   "gpuMem"
+  ]
+ }
+]

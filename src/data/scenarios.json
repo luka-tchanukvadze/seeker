@@ -1,0 +1,74 @@
+[
+ {
+  "id": "normal",
+  "kind": "analysis",
+  "title": "Normal load",
+  "input": "CPU 5-30%, available RAM 40-60%, disk latency 1-5 ms",
+  "expected": "No event and no recommendation",
+  "requirement": "F3"
+ },
+ {
+  "id": "spike",
+  "kind": "analysis",
+  "title": "Short spike",
+  "input": "CPU 100% for 20 seconds, then normal load",
+  "expected": "No event (fewer than 10 of 12 samples match)",
+  "requirement": "F3"
+ },
+ {
+  "id": "ram-repeat",
+  "kind": "analysis",
+  "title": "Repeated memory shortage",
+  "input": "Available RAM 4-8% in work hours on 4 of 7 days; swap occupied",
+  "expected": "Events, then the 'consider more RAM' recommendation (row 3)",
+  "requirement": "F3, F4"
+ },
+ {
+  "id": "gaming",
+  "kind": "analysis",
+  "title": "Demanding but normal work",
+  "input": "One evening: available RAM 6-9% for a few minutes while gaming; other days normal",
+  "expected": "An event may appear, but no hardware upgrade recommendation",
+  "requirement": "F4"
+ },
+ {
+  "id": "gpu-sensor",
+  "kind": "sensor",
+  "title": "GPU temperature unavailable",
+  "input": "gpu.temp_c is always null (cpu_temp_c too, to test the display)",
+  "expected": "Shown as 'unavailable'; the GPU rule is not evaluated",
+  "requirement": "F8"
+ },
+ {
+  "id": "disconnect",
+  "kind": "connection",
+  "title": "Agent connection lost",
+  "input": "Measurements stop for 15 minutes",
+  "expected": "Status 'no connection'; the gap is visible in the history",
+  "requirement": "F6"
+ },
+ {
+  "id": "expired",
+  "kind": "command",
+  "title": "Command expires",
+  "input": "The agent asks for commands only after the 2-minute expiry",
+  "expected": "Not executed; status 'expired'",
+  "requirement": "N4"
+ },
+ {
+  "id": "lost-ack",
+  "kind": "command",
+  "title": "Confirmation lost",
+  "input": "The agent's 'done' report is lost once and resent",
+  "expected": "Not executed twice; the identical repeated report is ignored",
+  "requirement": "N4"
+ },
+ {
+  "id": "shutdown-fail",
+  "kind": "command",
+  "title": "Shutdown not confirmed",
+  "input": "After 'accepted', measurements continue for over 5 minutes",
+  "expected": "Status 'could not be confirmed'",
+  "requirement": "F5, N4"
+ }
+]
